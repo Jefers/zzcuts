@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowRight, Scissors, Clock, Shield } from 'lucide-react';
+import { ArrowRight, Scissors } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -61,7 +61,7 @@ const ZZCutsLanding = () => {
     return () => ctx.revert();
   }, []);
 
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  //const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   return (
     <>
